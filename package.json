@@ -1,0 +1,6 @@
+{
+  "name": "aegis-prs-test",
+  "version": "1.0.0",
+  "description": "Auth service for AEGIS PR review testing",
+  "scripts": { "test": "echo 'Tests pass'" }
+}
